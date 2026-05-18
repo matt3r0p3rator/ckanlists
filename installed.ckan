@@ -1,0 +1,275 @@
+{
+    "spec_version": "v1.6",
+    "identifier": "installed-Kerbal-Space-Program",
+    "name": "installed-Kerbal Space Program",
+    "abstract": "A list of modules installed on the Kerbal Space Program KSP instance",
+    "author": "matt3r",
+    "version": "2026.05.18.05.40.56",
+    "ksp_version_min": "1.12.5",
+    "ksp_version_max": "1.12.5",
+    "license": "unknown",
+    "depends": [
+        {
+            "name": "Waterfall",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ReStock",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Astrogator",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "AstronomersVisualPack",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "AVP-8kTextures",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "HUDReplacer",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "KerbalEngineerRedux",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "MechJeb2",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "OuterPlanetsMod",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "AlarmEnhancements",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "BetterKerbol",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "BetterScreenMessages",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "BetterTimeWarpCont",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "CommunityDeltaVMaps",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "CommunityDeltaVMaps-OPM",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "CommunityResourcePack",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "CommunityTechTree",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "CustomBarnKit",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "DebugStuff",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Deferred",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "DistantObject",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "EditorExtensionsRedux",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Firefly",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "HeatControl",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "KAS",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "kOS-Astrogator",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "kOS-KerbalEngineer",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "kOS-MechJeb2",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "KSPBurst",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "KWRocketryRebalanced",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Labradoodle",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ManeuverQueue",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "MoarKerbalsParts",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ModularComputerPackageRevived",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ModularRocketSystem",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "NavballDockAlignIndCE",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "OPMAllinOneKSPediaDeltaVMap",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "PartCommanderCont",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "PreciseNode",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "RasterPropMonitor",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "RestockRigidLegs",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ReStockPlus",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Reviva",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "RocketSoundEnhancement",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "SRBWaterfallEffects",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ScattererOPM",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Scatterer-config",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Scatterer-sunflare",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ShuttleLiftingBodyCormorantAeronology",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "SillyPhotonDrives",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "AutoVesselRenamer",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "StockWaterfallEffects",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "SupplementaryElectricEngines",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "NewTantaresLV",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "TextureReplacer",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "JanitorsCloset",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "Trajectories",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "TransferWindowPlannerFork",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "TriggerAu-Flags",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "TUFX",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "VABOrganizer-SheepDog",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "VaporCones",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "WaterfallRestock",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "WaterfallExtensions",
+            "suppress_recommendations": true
+        },
+        {
+            "name": "ZTheme",
+            "suppress_recommendations": true
+        }
+    ],
+    "release_date": "2026-05-18T17:40:56.246213Z",
+    "kind": "metapackage"
+}
